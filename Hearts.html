@@ -1,0 +1,176 @@
+<!doctype html><html lang="de"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hearts 09 · Kartenlounge</title><style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#577b94,#152b43 70%);font:15px system-ui;color:#f7f2e8}.shell{max-width:1180px;margin:auto;padding:14px}header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}h1{font:700 30px Georgia;margin:0;color:#fff4d9;letter-spacing:1px}header small{display:block;color:#b7d6e4;font-size:12px}.topbtn{background:#28495c;color:#f6e9d2;border:1px solid #7194a4;border-radius:11px;padding:10px;cursor:pointer}.table{position:relative;min-height:560px;border:10px solid #ba8b58;border-radius:90px;background:radial-gradient(ellipse at 50% 40%,#298779,#0b594f 82%);box-shadow:inset 0 0 0 3px #f6d39c70,inset 0 0 50px #003c3a,0 16px 35px #071a2e99;overflow:hidden}.player{position:absolute;background:#0a4b4b99;border:1px solid #b2e4d277;border-radius:15px;padding:8px 12px;min-width:125px;text-align:center}.player b{display:block;font-size:15px}.player small{color:#d5f3e8}.player.active{box-shadow:0 0 0 3px #f9d47a}.north{top:15px;left:50%;transform:translateX(-50%)}.west{left:14px;top:44%;transform:translateY(-50%)}.east{right:14px;top:44%;transform:translateY(-50%)}.south{bottom:10px;left:50%;transform:translateX(-50%);min-width:180px}.trick{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);width:250px;height:230px}.played{position:absolute;transform:translate(-50%,-50%)}.played.n{left:50%;top:20%}.played.w{left:23%;top:50%}.played.e{left:77%;top:50%}.played.s{left:50%;top:80%}.card{position:relative;width:76px;height:109px;border:2px solid #fff;border-radius:10px;background:linear-gradient(150deg,#fffefa,#f0e8d9);box-shadow:2px 5px 0 #b6b1a6,3px 8px 13px #001f2f80;color:#263447;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;user-select:none;transition:transform .18s,box-shadow .18s}.card.red{color:#c9324e}.card .corner{position:absolute;left:7px;top:5px;font:900 20px Georgia;line-height:17px;text-align:center}.card .corner span{display:block;font-size:19px}.card .center{font:56px Georgia;line-height:1}.card:after{content:'';position:absolute;inset:5px;border:1px solid #d6c9b0;border-radius:6px;pointer-events:none}.card.back{background:repeating-linear-gradient(45deg,#225d7b 0 8px,#317e9d 8px 12px);border:4px solid #fff5dd}.card.back:before{content:'♥';color:#fff4d7;font:36px Georgia}.card.back:after{border:2px solid #f8dfac}.hand{display:flex;justify-content:center;gap:0;padding:18px 10px 5px;min-height:140px;overflow-x:auto}.hand .card{margin-left:-12px;cursor:pointer}.hand .card:first-child{margin-left:0}.hand .card:hover{transform:translateY(-14px);z-index:2}.hand .card.legal{box-shadow:0 0 0 3px #f9d47a,2px 5px 0 #b6b1a6,3px 8px 13px #001f2f80}.hand .card.illegal{opacity:.5;cursor:default}.hand .card.chosen{transform:translateY(-18px);box-shadow:0 0 0 4px #ffb974,3px 8px 13px #001f2f80}.hand .card:disabled{cursor:default}.status{text-align:center;min-height:28px;margin:10px auto;color:#fff2d3;font-weight:700}.controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:11px;background:#ffce86;color:#543621;padding:11px 16px;font-weight:850;cursor:pointer}.btn:disabled{opacity:.4;cursor:default}.score{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:8px}.score span{background:#1c3b52;border:1px solid #698c9a;border-radius:9px;padding:6px 11px;font-size:13px}.overlay{position:fixed;inset:0;background:#071b2ddc;display:none;align-items:center;justify-content:center;z-index:20;padding:15px}.overlay.show{display:flex}.dialog{max-width:540px;width:100%;background:#fff7e9;color:#284456;border:4px solid #d4aa71;border-radius:20px;padding:24px;box-shadow:0 20px 50px #0009}.dialog h2{font:700 26px Georgia;margin:0 0 10px}.dialog p{line-height:1.5}.passnote{text-align:center;color:#fff2d0;font-size:13px;margin:5px}.hint{position:absolute;left:50%;top:74%;transform:translateX(-50%);color:#c6e5d7;font-size:12px;text-align:center;white-space:nowrap}.tag{display:inline-block;background:#ffe0a3;color:#614128;padding:4px 9px;border-radius:20px;font-weight:800;font-size:12px}@media(max-width:720px){.shell{padding:5px}h1{font-size:23px}.table{min-height:450px;border-width:6px;border-radius:45px}.player{min-width:82px;padding:5px;font-size:12px}.player b{font-size:12px}.player small{font-size:10px}.west{left:4px}.east{right:4px}.trick{width:190px;height:190px;top:46%}.card{width:57px;height:83px;border-radius:7px}.card .corner{font-size:15px;line-height:13px;left:5px}.card .corner span{font-size:14px}.card .center{font-size:40px}.hand{justify-content:flex-start;padding-left:15px}.hand .card{margin-left:-10px}.played.w{left:24%}.played.e{left:76%}.hint{display:none}}
+.trick{top:50%;width:245px;height:225px}.played.n{left:50%;top:23%}.played.w{left:25%;top:50%}.played.e{left:75%;top:50%}.played.s{left:50%;top:77%}.card{border-width:1px;box-shadow:1px 2px 0 #c6c0b7,2px 5px 9px #001f2f66;background:linear-gradient(150deg,#fffefa,#f6f1e8)}.card:after{inset:4px;border-color:#e7dfd2}.card .corner{font-weight:700}.card .center{font-size:51px}.hand .card.legal{box-shadow:0 0 0 2px #f9d47a,1px 2px 0 #c6c0b7,2px 5px 9px #001f2f66}.played{z-index:2}@media(max-width:720px){.trick{top:51%;width:195px;height:195px}.card .center{font-size:37px}}
+.trick .card.played{position:absolute!important;margin:0;transform:translate(-50%,-50%);left:50%;top:50%}.trick .card.played.n{left:50%;top:23%}.trick .card.played.w{left:25%;top:50%}.trick .card.played.e{left:75%;top:50%}.trick .card.played.s{left:50%;top:77%}
+.flight{position:fixed!important;z-index:100;pointer-events:none;transform:none;transition:transform .68s cubic-bezier(.2,.75,.25,1);margin:0!important;box-shadow:0 10px 22px #001f2f88!important}.trick .played{visibility:visible}@media(prefers-reduced-motion:reduce){.flight{transition-duration:.05s}}
+.player .deckBack{display:block;width:33px;height:45px;margin:7px auto 0;border:2px solid #fff5dd;border-radius:5px;background:repeating-linear-gradient(45deg,#225d7b 0 6px,#3d8ca8 6px 10px);box-shadow:2px 3px 0 #0c4a5b,0 4px 7px #002a3b66;position:relative}.player .deckBack:after{content:'♥';position:absolute;inset:0;display:grid;place-items:center;color:#fff4d7;font:20px Georgia}.player b,.player small{visibility:visible!important}.player .deckBack{flex-shrink:0}@media(max-width:720px){.player .deckBack{width:25px;height:34px;margin:4px auto 0}.player .deckBack:after{font-size:15px}}
+.hand .card.preselected{opacity:.16!important;pointer-events:none}.pendingFlight{z-index:90!important;box-shadow:0 0 0 3px #ffdc86,0 10px 22px #001f2f88!important}.hand .card:disabled{pointer-events:none}
+
+/* Hearts 08: iPad landscape and portrait fit into one viewport. */
+@media (pointer:coarse) and (min-width:700px){
+ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+ .shell{height:100vh;height:100dvh;max-width:none;padding:6px 10px;display:flex;flex-direction:column;overflow:hidden;gap:4px}
+ header{flex:0 0 38px;margin:0}h1{font-size:25px}.topbtn{padding:7px 12px;min-height:36px}
+ .table{flex:1 1 auto;min-height:0;border-width:7px;border-radius:55px;overflow:hidden}
+ .player{padding:5px 9px;min-width:110px}.player .deckBack{width:25px;height:33px;margin:3px auto 0}.player .deckBack:after{font-size:14px}
+ .north{top:8px}.west{left:8px;top:44%}.east{right:8px;top:44%}.south{bottom:7px}
+ .trick{width:240px;height:210px;top:49%}
+ .status{flex:0 0 22px;min-height:0;margin:0;font-size:13px;line-height:22px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+ .hand{flex:0 0 109px;min-height:0;padding:7px 5px 4px;overflow:hidden;justify-content:center;align-items:flex-end;touch-action:manipulation}
+ .hand .card{width:64px;height:92px;margin-left:clamp(-53px,calc((100vw - 40px - 832px)/12),-8px);touch-action:manipulation}
+ .hand .card:first-child{margin-left:0}
+ .hand .card:hover{transform:none}.hand .card.chosen{transform:translateY(-9px)}
+ .card .corner{font-size:17px;line-height:15px}.card .corner span{font-size:16px}.card .center{font-size:43px}
+ .passnote{flex:0 0 16px;margin:0;font-size:11px;line-height:16px}
+ .controls{flex:0 0 38px;gap:8px;align-items:center}.controls .btn{min-height:36px;padding:7px 15px}
+ .score{flex:0 0 30px;min-height:0;margin:0;gap:5px;align-items:center;overflow:hidden;flex-wrap:nowrap}
+ .score span{font-size:11px;padding:4px 8px;white-space:nowrap}
+ .hint{display:none}
+}
+@media (pointer:coarse) and (min-width:700px) and (orientation:portrait){
+ .table{border-radius:58px}.north{top:10px}.west,.east{top:37%}.south{bottom:8px}
+ .trick{top:53%;width:245px;height:235px}
+ .hand{flex-basis:116px}.hand .card{width:66px;height:96px;margin-left:clamp(-54px,calc((100vw - 30px - 858px)/12),-8px)}
+ .status{font-size:12px}
+}
+@media (pointer:coarse) and (min-width:700px) and (orientation:landscape){
+ .table{border-radius:75px}.trick{top:51%;width:260px;height:210px}
+ .hand{flex-basis:104px}.hand .card{height:88px;width:63px;margin-left:clamp(-51px,calc((100vw - 40px - 819px)/12),-8px)}
+}
+
+/* Hearts 09: larger, legible iPad cards; opaque inactive cards. */
+@media (pointer:coarse) and (min-width:700px){
+ .hand{flex-basis:151px!important;padding:10px 8px 5px!important;align-items:flex-end}
+ .hand .card{width:90px!important;height:130px!important;
+  margin-left:min(-10px,calc((100vw - 36px - 1170px)/12))!important;
+  border-radius:10px!important;position:relative}
+ .hand .card:first-child{margin-left:0!important}
+ .hand .card.illegal{opacity:1!important;filter:none!important;background:linear-gradient(150deg,#fffefa,#f6f1e8)!important}
+ .hand .card.illegal .corner,.hand .card.illegal .center{opacity:.48}
+ .hand .card.legal{z-index:1}.hand .card.chosen{z-index:15;transform:translateY(-12px)!important}
+ .hand .card .corner{font-size:21px!important;line-height:18px!important;left:7px!important;top:6px!important}
+ .hand .card .corner span{font-size:20px!important}.hand .card .center{font-size:54px!important}
+ .trick{width:330px!important;height:300px!important;top:50%!important}
+ .trick .card{width:90px;height:130px;border-radius:10px}
+ .trick .card .corner{font-size:19px;line-height:17px}.trick .card .corner span{font-size:18px}
+ .trick .card .center{font-size:54px}
+ .north{top:8px}.west,.east{top:35%}.south{bottom:8px}
+ .table{border-radius:50px}
+}
+@media (pointer:coarse) and (min-width:700px) and (orientation:portrait){
+ .table{flex-grow:0;flex-basis:calc(100dvh - 330px);max-height:760px}
+ .trick{top:51%!important}
+ .west,.east{top:39%}
+}
+@media (pointer:coarse) and (min-width:700px) and (orientation:landscape){
+ .hand{flex-basis:145px!important}.hand .card{height:125px!important;width:87px!important;
+ margin-left:min(-10px,calc((100vw - 36px - 1131px)/12))!important}
+ .trick{width:310px!important;height:255px!important}
+ .trick .card{width:82px;height:118px}
+}
+</style><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/icon-192.png"><style id="hub-nav-style">#hub-back{position:fixed;z-index:99999;right:12px;bottom:12px;padding:9px 14px;border-radius:24px;background:#fff7e8;color:#183a45;border:2px solid #bd9455;font:700 14px system-ui;text-decoration:none;box-shadow:0 3px 12px #0004}#hub-back:focus-visible{outline:3px solid #2877f0}</style></head><body><div class="shell"><header><div><h1>♥ Hearts</h1></div><button class="topbtn" id="rules">ⓘ Regeln</button></header><div class="table"><div class="player north" id="p2"><b>◆ Lena</b><small></small></div><div class="player west" id="p1"><b>♣ Max</b><small></small></div><div class="player east" id="p3"><b>♠ Nora</b><small></small></div><div class="player south" id="p0"><b>♥ Du</b><small></small></div><div class="trick" id="trick"></div><div class="hint" id="tableHint">Herz zählt 1 · Pik-Dame zählt 13</div></div><div class="status" id="status" aria-live="polite"></div><div class="hand" id="hand"></div><div class="passnote" id="passnote"></div><div class="controls"><button class="btn" id="confirm" hidden>3 Karten weitergeben</button><button class="btn" id="next" hidden>Weiter</button><button class="btn" id="new">Neues Spiel</button></div><div class="score" id="score"></div></div><div class="overlay" id="overlay"><div class="dialog"><h2 id="modalTitle">Hearts</h2><div id="modalText"></div><button class="btn" id="close">Schließen</button></div></div><script>
+(()=>{'use strict';const $=id=>document.getElementById(id),names=['Du','Max','Lena','Nora'],suits=['♣','♦','♠','♥'],ranks={11:'B',12:'D',13:'K',14:'A'};let hands=[],total=[0,0,0,0],roundScore=[0,0,0,0],round=0,passMode=false,chosen=new Set(),leader=0,turn=0,trick=[],heartsBroken=false,firstTrick=true,busy=false,gameOver=false,serial=0,aiScheduled=false,pendingCard=null,pendingGhost=null;const sleep=ms=>new Promise(r=>setTimeout(r,ms));const suit=c=>c.s,points=c=>c.s===3?1:c.s===2&&c.r===12?13:0;function label(c){return (ranks[c.r]||c.r)+suits[c.s]}function cardEl(c){let b=document.createElement('button');b.type='button';b.className='card'+(c.s===1||c.s===3?' red':'');b.innerHTML=`<span class="corner">${ranks[c.r]||c.r}<span>${suits[c.s]}</span></span><span class="center">${suits[c.s]}</span>`;b.setAttribute('aria-label',label(c));return b}function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function sortHand(a){a.sort((x,y)=>x.s-y.s||x.r-y.r)}function modal(title,html){$('modalTitle').textContent=title;$('modalText').innerHTML=html;$('overlay').classList.add('show')}function close(){$('overlay').classList.remove('show')}function start(){serial++;round=0;total=[0,0,0,0];gameOver=false;deal()}function deal(){serial++;round++;roundScore=[0,0,0,0];heartsBroken=false;firstTrick=true;trick=[];chosen.clear();busy=false;aiScheduled=false;clearPending();hands=Array.from({length:4},()=>[]);let deck=[];for(let s=0;s<4;s++)for(let r=2;r<=14;r++)deck.push({s,r});shuffle(deck);for(let i=0;i<52;i++)hands[i%4].push(deck[i]);hands.forEach(sortHand);passMode=(round-1)%4!==3;leader=hands.findIndex(h=>h.some(c=>c.s===0&&c.r===2));turn=leader;render();if(passMode){$('status').textContent='Wähle 3 Karten zum Weitergeben';$('passnote').textContent=['Nach links','Nach rechts','Gegenüber','Keine Weitergabe'][(round-1)%4];}else{void advance()}}function legalCards(id){let h=hands[id];if(!trick.length){if(firstTrick)return h.filter(c=>c.s===0&&c.r===2);let nonHearts=h.filter(c=>c.s!==3);return heartsBroken||!nonHearts.length?h:nonHearts}let follow=h.filter(c=>c.s===trick[0].c.s);if(follow.length)return follow;if(firstTrick){let safe=h.filter(c=>points(c)===0);if(safe.length)return safe}return h}function render(){for(let i=0;i<4;i++){let p=$('p'+i);p.classList.toggle('active',turn===i&&!passMode&&!busy);p.querySelector('small').textContent=`${hands[i].length} Karten · ${roundScore[i]} Strafpunkte`;if(i!==0){let back=p.querySelector('.deckBack');if(!back){back=document.createElement('span');back.className='deckBack';p.append(back)}back.style.display=hands[i].length?'block':'none'}}let t=$('trick');t.replaceChildren();for(let play of trick){let el=cardEl(play.c);el.disabled=true;el.classList.add('played',['s','w','n','e'][play.id]);t.append(el)}let h=$('hand');h.replaceChildren();let legal=legalCards(0);hands[0].forEach((c,i)=>{let b=cardEl(c);if(passMode){b.classList.toggle('chosen',chosen.has(i));b.onclick=()=>{if(chosen.has(i))chosen.delete(i);else if(chosen.size<3)chosen.add(i);render()}}else{let allowed=!busy&&!gameOver&&turn===0&&legal.includes(c);b.classList.add(allowed?'legal':'illegal');b.disabled=!allowed&&turn===0;b.classList.toggle('preselected',!!pendingCard&&pendingCard.c===c);if(turn!==0&&!gameOver){b.disabled=false;b.classList.remove('illegal');b.onclick=()=>preplay(i)}else b.onclick=()=>play(0,i)}h.append(b)});$('confirm').hidden=!passMode;$('confirm').disabled=chosen.size!==3||busy;$('next').hidden=true;$('score').replaceChildren();names.forEach((name,i)=>{let e=document.createElement('span');e.textContent=name+': '+total[i]+' Punkte';$('score').append(e)});if(!passMode&&!gameOver)$('status').textContent=pendingCard?'Karte vorgemerkt · '+names[turn]+' spielt noch':names[turn]+' ist am Zug · Runde '+round}async function pass(){
+ if(!passMode||chosen.size!==3||busy)return;
+ busy=true;$('confirm').disabled=true;
+ const stamp=serial,dir=[1,3,2][(round-1)%4];
+ const picks=[...chosen].sort((a,b)=>a-b);
+ const out=hands.map(()=>[]);
+ out[0]=picks.map(i=>hands[0][i]);
+ for(let id=1;id<4;id++){
+  out[id]=hands[id].map((c,i)=>({c,i,v:points(c)*3+c.r/14+(c.s===2?2:0)})).sort((a,b)=>b.v-a.v).slice(0,3).map(x=>x.c);
+ }
+ // The cards stay at their origin until the animation reaches its destination.
+ const flights=[];
+ for(let k=0;k<3;k++){
+  for(let id=0;id<4;id++){
+   const to=(id+dir)%4;
+   const from=id===0?$('hand').children[picks[k]]:$('p'+id).querySelector('.deckBack');
+   const target=to===0?$('hand'):$('p'+to).querySelector('.deckBack');
+   flights.push((async()=>{await sleep(k*70);await flyCard(out[id][k],from,target,true)})());
+  }
+ }
+ await Promise.all(flights);
+ if(stamp!==serial)return;
+ for(let id=0;id<4;id++){
+  for(const c of out[id]){const i=hands[id].indexOf(c);if(i>=0)hands[id].splice(i,1)}
+ }
+ for(let id=0;id<4;id++)hands[(id+dir)%4].push(...out[id]);
+ hands.forEach(sortHand);chosen.clear();passMode=false;busy=false;
+ leader=hands.findIndex(h=>h.some(c=>c.s===0&&c.r===2));turn=leader;render();void advance();
+}
+function clearPending(){if(pendingGhost)pendingGhost.remove();pendingGhost=null;pendingCard=null}
+async function preplay(index){
+ if(passMode||turn===0||gameOver||pendingCard)return;
+ const c=hands[0][index],stamp=serial;
+ pendingCard={c};
+ const source=$('hand').children[index],a=source.getBoundingClientRect(),dest=trickDestination(0).getBoundingClientRect();
+ const ghost=cardEl(c);ghost.classList.add('flight','pendingFlight');ghost.style.left=(a.left+a.width/2-38)+'px';ghost.style.top=(a.top+a.height/2-54)+'px';ghost.style.width='76px';ghost.style.height='109px';document.body.append(ghost);pendingGhost=ghost;render();
+ await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+ ghost.style.transform=`translate(${dest.left+dest.width/2-(a.left+a.width/2)}px,${dest.top+dest.height/2-(a.top+a.height/2)}px) scale(.92)`;
+ await sleep(690);if(stamp!==serial)return;
+ if(turn===0)void resolvePending();
+}
+function resolvePending(){if(!pendingCard||turn!==0||busy||passMode)return;let i=hands[0].indexOf(pendingCard.c);if(i<0||!legalCards(0).includes(pendingCard.c)){clearPending();render();return}const c=pendingCard.c;clearPending();void play(0,i,true)}
+async function flyCard(c,from,to,hideSource=true){
+ if(!from||!to)return;
+ const a=from.getBoundingClientRect(),b=to.getBoundingClientRect();
+ const ghost=cardEl(c);ghost.classList.add('flight');
+ ghost.style.left=a.left+(a.width-ghost.offsetWidth)/2+'px';
+ ghost.style.top=a.top+(a.height-ghost.offsetHeight)/2+'px';
+ // First insert with the actual dimensions before measuring.
+ ghost.style.width='76px';ghost.style.height='109px';
+ document.body.append(ghost);
+ const x=a.left+a.width/2-38,y=a.top+a.height/2-54;
+ ghost.style.left=x+'px';ghost.style.top=y+'px';
+ const previous=from.style.visibility;
+ if(hideSource)from.style.visibility='hidden';
+ await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+ if(from.classList.contains('deckBack'))ghost.style.transitionDuration='.54s';ghost.style.transform=`translate(${b.left+b.width/2-(x+38)}px,${b.top+b.height/2-(y+54)}px) scale(.92)`;
+ await sleep(matchMedia('(prefers-reduced-motion: reduce)').matches?60:(from.classList.contains('deckBack')?550:690));
+ ghost.remove();if(hideSource)from.style.visibility=previous;
+}
+function trickDestination(id){const box=$('trick').getBoundingClientRect();const pos=[[.5,.77],[.25,.5],[.5,.23],[.75,.5]][id];return {getBoundingClientRect:()=>({left:box.left+box.width*pos[0]-38,top:box.top+box.height*pos[1]-54,width:76,height:109})}}
+async function collectTrick(winner){
+ const dest=$('p'+winner);
+ const cards=[...$('trick').querySelectorAll('.played')];
+ await Promise.all(trick.map((p,i)=>flyCard(p.c,cards[i],dest,true)));
+}
+async function play(id,index,alreadyFlown=false){
+ if(passMode||busy||turn!==id)return;
+ const c=hands[id][index];if(!legalCards(id).includes(c))return;
+ const stamp=serial;busy=true;aiScheduled=false;
+ const source=id===0?$('hand').children[index]:$('p'+id).querySelector('.deckBack');
+ if(!alreadyFlown)await flyCard(c,source,trickDestination(id),true);
+ if(stamp!==serial)return;
+ hands[id].splice(index,1);if(c.s===3)heartsBroken=true;
+ trick.push({id,c});turn=(turn+1)%4;busy=false;render();
+ if(trick.length===4){
+  busy=true;render();await sleep(650);
+  if(stamp!==serial)return;
+  const lead=trick[0].c.s,winner=trick.filter(p=>p.c.s===lead).reduce((a,b)=>b.c.r>a.c.r?b:a).id;
+  const gained=trick.reduce((sum,p)=>sum+points(p.c),0);
+  $('status').textContent=names[winner]+' gewinnt den Stich'+(gained?' · '+gained+' Strafpunkte':'');
+  await sleep(350);if(stamp!==serial)return;
+  await collectTrick(winner);if(stamp!==serial)return;
+  roundScore[winner]+=gained;leader=winner;turn=winner;trick=[];firstTrick=false;busy=false;render();
+  if(hands.every(h=>!h.length)){finishRound();return}
+ }
+ if(turn===0)resolvePending();else void advance();
+}
+async function advance(){
+ if(passMode||gameOver||busy||turn===0||aiScheduled)return;
+ aiScheduled=true;
+ const id=serial,who=turn;
+ await sleep(430);
+ if(id!==serial||busy||turn!==who||passMode||gameOver){aiScheduled=false;return}
+ let legal=legalCards(who),lead=trick[0]?.c.s;
+ let pick=legal.slice().sort((a,b)=>{
+  let va=points(a)*5+a.r/14,vb=points(b)*5+b.r/14;
+  if(lead!==undefined){va+=(a.s===lead?a.r/4:0);vb+=(b.s===lead?b.r/4:0)}
+  return va-vb
+ })[0];
+ aiScheduled=false;
+ if(pick)await play(who,hands[who].indexOf(pick));
+}
+function finishRound(){let shooter=roundScore.findIndex(n=>n===26);if(shooter>=0){roundScore=roundScore.map((v,i)=>i===shooter?0:26)}roundScore.forEach((v,i)=>total[i]+=v);let rows=names.map((n,i)=>`${n}: ${roundScore[i]} Strafpunkte · Gesamt ${total[i]}`).join('<br>');if(shooter>=0)rows+='<p><b>'+names[shooter]+' hat alle 26 Strafpunkte gesammelt (Shoot the Moon)!</b></p>';let end=total.some(v=>v>=100);gameOver=end;render();if(end){let best=Math.min(...total);modal('Spielende',rows+'<p><b>Gewonnen: '+names.filter((_,i)=>total[i]===best).join(' & ')+'</b></p>');$('close').onclick=()=>{close();start()}}else{modal('Runde '+round+' beendet',rows+'<p>Weiter zur nächsten Runde.</p>');$('close').onclick=()=>{close();deal()}}}function rules(){modal('Hearts · Regeln','<p>Vier Spieler erhalten je 13 Karten. In drei von vier Runden gibst du 3 Karten weiter: links, rechts, gegenüber, dann keine Weitergabe.</p><p>Die Kreuz 2 eröffnet. Farbe muss bedient werden. Herz darf erst angespielt werden, nachdem ein Herz abgeworfen wurde, außer du hast nur Herzen. Im ersten Stich dürfen keine Strafkarten abgeworfen werden, sofern andere Karten vorhanden sind.</p><p>Jedes Herz zählt 1 Strafpunkt, die Pik-Dame 13. Wer alle 26 Strafpunkte sammelt, bekommt 0 und alle anderen 26. Sobald jemand 100 Gesamtpunkte erreicht, gewinnt die niedrigste Punktzahl.</p>');$('close').onclick=close}$('rules').onclick=rules;$('new').onclick=start;$('confirm').onclick=pass;$('close').onclick=close;start()})();
+</script><a id="hub-back" href="./index.html" aria-label="Zur Spielauswahl">⌂ Spiele</a><script>if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script></body></html>
